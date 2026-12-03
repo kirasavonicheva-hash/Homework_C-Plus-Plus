@@ -5,7 +5,6 @@ void showStock(int den, int ostatok){
     std::cout << "День: " << den << "\n" << "Остаток: " << ostatok << "\n";
    }
 
-
 int main() {
 
     SetConsoleOutputCP(CP_UTF8);
