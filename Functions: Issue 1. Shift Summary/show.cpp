@@ -1,8 +1,8 @@
 #include <iostream>
 #include <windows.h>
 
-void showStock(int den, int ostatok){
-    std::cout << "День: " << den << "\n" << "Остаток: " << ostatok << "\n";
+void showStock(int Day, int Remainder){
+    std::cout << "День: " << Day << "\n" << "Остаток: " << Remainder << "\n";
    }
 
 int main() 
