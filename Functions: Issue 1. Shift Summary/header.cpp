@@ -5,7 +5,6 @@ void printHeader(){
     std::cout << "Диспетчер склада" ;
    }
 
-
 int main() {
 
     SetConsoleOutputCP(CP_UTF8);
