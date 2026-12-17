@@ -14,7 +14,7 @@ int main() {
  
     for (int i = 1; i <= n; i++)                      //Изначально For а надо for
     {
-        sum += i;                                     // строка Б
+        sum += i;                                     //Вместо n нужно i
     }
  
     std::cout << "Сумма чисел от 1 до " << n << ": " << sum << std::endl;
